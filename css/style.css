@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: rgb(201, 201, 201);
+    font-family: "Jersey 25", sans-serif;
+}
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    background: black;
+    padding: 20px 0;
+    box-shadow: 0 4px 15px black;
+}
+
+nav a {
+    position: relative;
+    text-decoration: none;
+    color: white;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 10px 5px;
+}
+
+
+
+nav a:hover {
+    color: #ff3c3c;
+}
+
+.contact{
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    background: rgb(51, 51, 51);
+    padding: 10px 20px;
+    box-shadow: 0 4px 15px black;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgb(221, 221, 221);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px black;
+    line-height: 1.7;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    font-size: 64px;
+    color: #494949;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+h2 {
+    color: #494949;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 26px;
+    text-align: justify;
+    font-size: 26px;
+}
+
+img {
+    width: 100%;
+    border-radius: 15px;
+    margin: 25px 0;
+    object-fit: cover;
+
+}
+
+dl {
+    background: #b9b9b9;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+dt {
+    font-size: 42px;
+    font-weight: bold;
+    color: #686868;
+    margin-bottom: 10px;
+}
+dd{
+    font-size: 24px;
+}
+
+
+ul {
+    padding-left: 20px;
+}
+
+
+li {
+    margin-bottom: 12px;
+    font-size: 24px;
+}
+
+.maininfo {
+    background:  #9e9e9e;
+    color: rgb(0, 0, 0);
+    padding: 25px;
+    border-radius: 20px;
+
+}
+
+.maininfo p {
+    margin: 0;
+}
+
+.maininfo dl{
+    margin-top: 10px;  
+    margin-bottom: 10px;
+}
+
+.img-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.img-grid figure {
+    background: #fff;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px black;
+    text-align: center;
+}
+
+.img-grid img {
+    width: 100%;
+    height: 220px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.img-grid figcaption {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+}
+
+.dane-osobowe{
+    display: flex;
+}
+
+.nazwa{
+    color: #686868;
+}
+
+h3{
+    font-size: 42px;
+    font-weight: bold;
+    color: #3e3e3e;
+    margin-bottom: 10px;
+}
+
+.zhyguli{
+    margin: 0;
+    padding: 0px;
+    display: flex;
+    position: relative;
+    right: -100px;
+    bottom: 15px;
+    width: 400px;
+}
+.samochody{
+    display: flex;
+}
+
+.porsche-grid {
+    width: 150%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 40px 0;
+}
+.porsche-grid figure {
+    background: #fff;
+    padding: 15px;
+    border-radius: 15px; 
+    text-align: center;
+}
+
+.porsche-grid figcaption {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+
